@@ -338,7 +338,7 @@ tooling = [
   "cwl2oci==0.1.1",
   "cwl2sbom==0.1.1",
   "cwl-baseline-plugin==0.1.1",
-  "cwl2codemeta==0.1.1",
+  "cwl2codemeta==0.2.0",
   "cwltool>=3.1",
   "PyYAML>=6,<7",
 ]
