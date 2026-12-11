@@ -336,7 +336,7 @@ tooling = [
   "cwl2inputs==0.1.1",
   "cwl2ogc==0.22.2",
   "cwl2oci==0.1.1",
-  "cwl2sbom==0.1.1",
+  "cwl2sbom==0.2.0",
   "cwl-baseline-plugin==0.1.1",
   "cwl2codemeta==0.1.1",
   "cwltool>=3.1",
